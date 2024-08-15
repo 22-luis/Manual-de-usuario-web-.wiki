@@ -26,7 +26,7 @@ Esta página cuenta con dos secciones las cuales se podrá navegar la primera, l
   
   ![conf-btn](https://github.com/user-attachments/assets/a9baf169-a081-4314-811c-ec961e512de8)
 
-### Mensajes emergentes: 
+# Mensajes emergentes: 
 
 ### 
 

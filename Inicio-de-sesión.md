@@ -22,9 +22,13 @@ Si las credenciales son correctas, el usuario es redirigido al dashboard, donde 
 
 ![btn-login](https://github.com/user-attachments/assets/9d5bf33a-b057-4a8f-8399-8f4b6aee971e)
  
-* El botón de inicio de sesión con Google activará el proceso de validación de credenciales sin necesidad de rellenar el formulario. En su lugar, el usuario solo deberá otorgar los permisos necesarios la primera vez para agilizar el acceso en el futuro.
+* El botón de inicio de sesión con Google activará el proceso de validación de credenciales sin necesidad de rellenar el formulario. En su lugar, el usuario solo deberá seleccionar la cuenta correspondiente y otorgar los permisos necesarios la primera vez para agilizar el acceso en el futuro.
 
 ![btng-login](https://github.com/user-attachments/assets/ffc6b68f-e5e3-4b9a-9697-ce564345fe6c)
+
+![Captura de pantalla_14-8-2024_234016_accounts google com](https://github.com/user-attachments/assets/3a27a2b5-113a-4ee6-b9bc-6711fbb9db50)
+
+![Captura de pantalla_14-8-2024_234037_accounts google com](https://github.com/user-attachments/assets/be1350f2-caa8-47a0-b229-94dc21535683)
 
 ## 
 

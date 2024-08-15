@@ -1,4 +1,4 @@
-# Descripción de la barra de navegación: {#descripción-de-la-barra-de-navegación:}
+# Descripción de la barra de navegación: 
 
 Contará con un botón ubicado en la parte superior izquierda que puede mostrar u ocultar el menú desplegable con solo dar clic sobre su icono y en esta podrá navegar entre las páginas o cerrar sesión. 
 
@@ -6,7 +6,7 @@ Contará con un botón ubicado en la parte superior izquierda que puede mostrar 
 
 ![bn2](https://github.com/user-attachments/assets/841a4696-a7a8-4030-828b-d8c925f93a0e)
 
-### Descripción de componentes: {#descripción-de-componentes:-4}
+### Descripción de componentes: 
 
 * Podremos cerrar esta sección dando click sobre el icono ubicado en la parte superior derecha.
 

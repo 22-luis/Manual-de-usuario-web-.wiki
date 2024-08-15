@@ -26,6 +26,11 @@ Esta página mostrará un listado de las facultades registradas en la universida
 
 * Si damos click en el botón de editar nos redirigirá a una página en la cual el usuario podrá cambiar el nombre y buscar materias, además dos botones con los cuales podremos cancelar o guardar los cambios hechos.
 
+* Cuenta con paginación para poder visualizar todos las facultades, la cual consta de los botones para avanzar a la siguiente página o volver a la anterior y también visualizar las páginas existentes destacando la página en la que nos encontramos con un fondo color azul para poder ubicarnos mejor.
+
+
+![pg](https://github.com/user-attachments/assets/b9245468-fdd6-43ed-94ff-001ed3d893fe)
+
 
 # Proceso de edición de facultades: 
 

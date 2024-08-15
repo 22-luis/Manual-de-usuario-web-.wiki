@@ -1,6 +1,6 @@
 ![user](https://github.com/user-attachments/assets/0124fe72-c03b-483e-96f5-5a7555253bbf)
 
-### Descripción de la página:
+# Descripción de la página:
 
 En esta sección podremos visualizar todos los usuarios registrados con su información correspondiente y el rol asignado a cada usuario, podrá controlar lo que se quiera mostrar, editar y eliminar los usuarios si posee los permisos necesarios luego de confirmar querer eliminarlo, además contará con la posibilidad de buscar a un usuario en específico mediante la barra de búsqueda. 
  

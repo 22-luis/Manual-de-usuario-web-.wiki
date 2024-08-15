@@ -42,7 +42,7 @@ Se le redirigirá a otra página la cual contendrá un pequeño formulario que r
   
   ![pcr3-fields](https://github.com/user-attachments/assets/70aa865b-4f49-4418-a6aa-6e7396d1c9a8)     
 
-### Mensajes emergentes: 
+# Mensajes emergentes: 
 
 | Explicación | Imagen |
 | ----- | ----- |
